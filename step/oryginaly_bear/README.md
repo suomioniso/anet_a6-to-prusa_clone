@@ -1,8 +1,8 @@
-# Oryginalne pliki STEP – Bear Upgrade
+# Original STEP files – Bear Upgrade
 
-Pliki w tym folderze pochodzą z projektu **Bear Upgrade** autorstwa Grégoire Saunier (BearLab):
+The files in this folder come from the **Bear Upgrade** project by Grégoire Saunier (BearLab):
 
 - `bear_upgrade_mk3-3s_black_psu.step` – <https://github.com/gregsaun/prusa_i3_bear_upgrade>
 - `bear_extruder_x_axis_mk3s.step` – <https://github.com/gregsaun/bear_extruder_and_x_axis>
 
-Udostępnione na licencji **GNU GPL v3** (<https://www.gnu.org/licenses/gpl-3.0.html>). Pliki są tu w niezmienionej postaci; posłużyły jako źródło brył dla zmodyfikowanych części w `czesci/`.
+Licensed under the **GNU GPL v3** (<https://www.gnu.org/licenses/gpl-3.0.html>). The files are included unmodified; they were used as the source geometry for the modified parts in `czesci/`.

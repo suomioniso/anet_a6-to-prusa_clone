@@ -1,24 +1,28 @@
-# Anet A6 → klon Prusy – model w FreeCADzie
+# Anet A6 → Prusa clone – FreeCAD model
 
-Przeróbka drukarki Anet A6 na konstrukcję wzorowaną na Prusie i3 MK3S: nowa rama z profili aluminiowych 2040, oś Y na prętach, silniki NEMA 17 i drukowane części mocujące.
+A conversion of the Anet A6 3D printer into a design based on the Prusa i3 MK3S: a new frame made of 2040 aluminium extrusions, a rod-guided Y axis, NEMA 17 motors and 3D-printed mounting parts.
 
-## Struktura
+## Repository layout
 
-| Ścieżka | Zawartość |
+| Path | Contents |
 |---|---|
-| `drukarka_diy.FCStd` | **Główny model** – kompletne złożenie (Assembly) w jednym pliku: 25 części, 68 więzów. Otwiera się samodzielnie. |
-| `czesci/` | Pojedyncze części jako osobne pliki FreeCAD (źródła części w złożeniu oraz części drukowane spoza niego: karetka X, ekstruder, uchwyty krańcówek, osłona zasilacza itd.). |
-| `step/` | Części wyeksportowane do STEP / 3MF – do druku albo otwarcia w innym CAD-zie. |
-| `step/oryginaly_bear/` | Oryginalne pliki STEP projektu [Bear Upgrade](https://github.com/gregsaun/prusa_i3_bear_upgrade) (licencja GPLv3), na których oparte są części drukowane. |
-| `archiwum/` | Stare wersje złożenia i pierwotne części zbudowane na siatkach STL. |
+| `drukarka_diy.FCStd` | **Main model** – the complete assembly (Assembly workbench) in a single file: 25 parts, 69 joints. Opens on its own, no external files needed. |
+| `czesci/` | Individual parts as separate FreeCAD files (sources of the parts used in the assembly, plus printed parts not included in it: X carriage, extruder, endstop holders, PSU cover, etc.). |
+| `step/` | Parts exported to STEP / 3MF – for printing or opening in other CAD software. |
+| `step/oryginaly_bear/` | Original STEP files from the [Bear Upgrade](https://github.com/gregsaun/prusa_i3_bear_upgrade) project (GPLv3) that the printed parts are based on. |
 
-## Wymagania
+## Requirements
 
-FreeCAD z wbudowanym warsztatem Assembly. Plik zapisano w FreeCAD 26.3; starsze wersje mogą go nie otworzyć poprawnie.
+FreeCAD with the built-in Assembly workbench. The files were saved with FreeCAD 26.3; older versions may not open them correctly.
 
-## Uwagi
+## Notes
 
-- Części w `drukarka_diy.FCStd` są skopiowane do środka pliku. Zmiana pliku w `czesci/` **nie** aktualizuje złożenia.
-- Części zaimportowane kiedyś z STL (siatki trójkątów) zostały zastąpione prawdziwymi bryłami z oryginalnych plików STEP projektu Bear, z naniesionymi z powrotem własnymi modyfikacjami. Szkice, które odwoływały się do krawędzi siatki, mają zamrożoną geometrię zewnętrzną.
-- Dwie osłony pod Aneta (`anetka_psu_holder`, `voron_psucover`) nadal są siatkami – nie dało się ich automatycznie zamienić na bryły.
-- Części z profilami 2040 w nazwie (`2040_370`, `2040_359` …) to profile o danej długości w mm.
+- The parts in `drukarka_diy.FCStd` are copied into the file. Editing a file in `czesci/` does **not** update the assembly.
+- Parts that were originally imported from STL (triangle meshes) have been replaced with proper solids taken from the original Bear Upgrade STEP files, with my modifications re-applied. Sketches that referenced mesh edges have their external geometry frozen.
+- The two Anet-specific covers (`anetka_psu_holder`, `voron_psucover`) are still meshes – they could not be converted to solids automatically.
+- Extrusion part names include their length in mm (`2040_370` = 2040 profile, 370 mm long).
+- File and part names are in Polish (e.g. `czesci` = parts, `silnik` = motor, `krancowka` = endstop, `uchwyt` = holder, `zebatka` = pulley).
+
+## License
+
+The files in `step/oryginaly_bear/` are © Grégoire Saunier (BearLab) and licensed under GPLv3. Parts derived from them are shared under the same terms.
