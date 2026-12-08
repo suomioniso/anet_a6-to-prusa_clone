@@ -3,6 +3,7 @@
 A conversion of the Anet A6 3D printer into a design based on the Prusa i3 MK3S: a new frame made of 2040 aluminium extrusions, a rod-guided Y axis, NEMA 17 motors and 3D-printed mounting parts.
 
 ## Repository layout
+<img width="4000" height="3000" alt="8772" src="https://github.com/user-attachments/assets/0722a302-1945-4829-af61-10352a306628" />
 
 | Path | Contents |
 |---|---|
@@ -26,3 +27,6 @@ FreeCAD with the built-in Assembly workbench. The files were saved with FreeCAD 
 ## License
 
 The files in `step/oryginaly_bear/` are © Grégoire Saunier (BearLab) and licensed under GPLv3. Parts derived from them are shared under the same terms.
+
+
+![Uploading 8772.jpg…]()
