@@ -1,0 +1,10 @@
+# Automatyczne kopie zapasowe FreeCADa
+*.FCBak
+*.FCStd1
+
+# Stare wersje, backupy i próby (zostają tylko lokalnie)
+archiwum/
+
+# G-code ze slicera (do wygenerowania ponownie z plików STEP/3MF)
+gcode/
+*.gcode
