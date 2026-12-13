@@ -16,7 +16,7 @@ Also there was smt wrong with those aluminum extrusions because grooves from imp
 
 | Path | Contents |
 |---|---|
-| `drukarka_diy.FCStd` | **Main model** – the complete assembly (Assembly workbench) in a single file: 25 parts, 69 joints. Opens on its own, no external files needed. |
+| `drukarka_diy.FCStd` | **Main model** – the complete assembly (Assembly workbench) in a single file: 29 parts, 73 joints. Opens on its own, no external files needed. |
 | `czesci/` | Individual parts as separate FreeCAD files (sources of the parts used in the assembly, plus printed parts not included in it: X carriage, extruder, endstop holders, PSU cover, etc.). |
 | `step/` | Parts exported to STEP / 3MF – for printing or opening in other CAD software. |
 | `step/oryginaly_bear/` | Original STEP files from the [Bear Upgrade](https://github.com/gregsaun/prusa_i3_bear_upgrade) project (GPLv3) that the printed parts are based on. |
