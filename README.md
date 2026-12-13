@@ -10,6 +10,8 @@ This project was done fairly quickly, during my internship. At the time I was on
 
 Because of that, **please treat this repository as a starting point, not as a finished build guide.** The model shows the general idea and how the parts fit together, but it still needs work: dimensions should be checked against real parts, some printed parts could be refined, and the wiring, electronics and firmware are not documented here. If you want to build something similar, expect to adjust things along the way.
 
+Also there was smt wrong with those aluminum extrusions because grooves from imported parts didn't fit propertly. I recommand checking them first before printing all parts.
+
 ## Repository layout
 
 | Path | Contents |
